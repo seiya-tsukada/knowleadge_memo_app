@@ -20,5 +20,5 @@ A AI-powered knowledge management and note taking application.
 - Setup
 
 ```
-TBD
+npm run dev
 ```
