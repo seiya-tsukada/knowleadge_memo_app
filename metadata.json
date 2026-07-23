@@ -1,0 +1,6 @@
+{
+  "name": "Memo App",
+  "description": "A modern, highly responsive memo application inspired by Google Keep, designed for web and mobile with note pinning, customizable colors, checklist tasks, sketch notes, and categorization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
