@@ -20,5 +20,7 @@ A AI-powered knowledge management and note taking application.
 - Setup
 
 ```
+cd knowleadge_memo_app
+npm install
 npm run dev
 ```
